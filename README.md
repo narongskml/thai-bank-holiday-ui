@@ -2,6 +2,9 @@
 
 A web-based calendar application for displaying Thai bank holidays with support for multiple languages (Thai and English) and export functionality.
 
+[Open now](https://narongskml.github.io/thai-bank-holiday-ui/)
+
+
 ## Screenshot
 
 ![Thai Bank Holiday Calendar](https://raw.githubusercontent.com/narongskml/thai-bank-holiday-ui/refs/heads/main/img/thaibankholiday.png)
